@@ -1,0 +1,1 @@
+JGold Inc. Testing footer, 11/21/2016
